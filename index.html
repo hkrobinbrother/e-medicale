@@ -1,0 +1,733 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/02e1b51531.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header class="   space-y-10 ">
+        <nav class=" bg-white max-w-7xl mx-auto px-4 items-center justify-center ">
+            <div class="grid grid-cols-1 gap-4   lg:flex justify-between items-center p-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-500"><span
+                            class="text-3xl text-white bg-blue-500 px-3 py-2 rounded-full">M</span>edical</h1>
+                </div>
+                <div class="
+                flex       space-x-6 text-[#4B5563]">
+                    <h1>Home</h1>
+                    <h1>Doctors</h1>
+                    <h1>Services</h1>
+                    <h1>About Us</h1>
+
+                </div>
+                <div>
+                    <button class="px-7 py-2 rounded-lg bg-blue-500 text-white cursor-pointer ">Sign Up</button>
+                </div>
+            </div>
+
+
+
+        </nav>
+        <div class="bg-gray-100">
+            <section class=" bg-gray-100   flex flex-col p-16 text-center space-y-10  items-center justify-between
+        ">
+                <div class="w-10/12 mx-auto space-y-3">
+                    <div class="space-y-6">
+                        <h1 class="text-4xl font-bold">Find Healthcare Services Near <br> You</h1>
+                        <p>Locate pharmacies, hospitals and medical services in your area. Book appointments and order
+                            medicines
+                            online.</p>
+                    </div>
+                    <div
+                        class="grid space-y-2 items-center justify-center lg:flex space-x-2 items-center justify-center">
+                        <input type="" placeholder="Search for medicines or healthcare services" id=""
+                            class="bg-white px-14 py-4 rounded-lg ">
+                        <button class="border-2 border-gray-200  px-4 py-4 rounded-lg "><i
+                                class="fa-solid fa-location-dot mr-2"></i>Location</button>
+                    </div>
+
+                    <div class="grid lg:grid-cols-4 gap-4 mt-18">
+                        <div class="bg-white p-4 rounded-lg space-y-4   ">
+                            <div class="w-22 h-22 ">
+                                <img src="/assets/benner-image/1b.png" alt="" class="object-fill w-22 h-22">
+                            </div>
+
+                            <div>
+                                <h1 class="text-xl font-bold text-left">Find Medicine</h1>
+                                <h1 class=" text-left">Search and order medicines from nearby pharmacies</h1>
+                            </div>
+
+                        </div>
+                        <div class="bg-white p-4 rounded-lg space-y-4   ">
+                            <div class="w-22 h-22">
+                                <img src="/assets/benner-image/2b.png" alt="" class="object-fill w-22 h-22">
+                            </div>
+                            <div>
+                                <h1 class="text-xl font-bold text-left">Find Medicine</h1>
+                                <p class="text-left">Search and order medicines from nearby pharmacies</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg space-y-4">
+                            <div class="w-22 h-22">
+                                <img src="/assets/benner-image/3b.png" alt="" class="w-22 h-22">
+                            </div>
+                            <div class="">
+                                <h1 class="text-xl font-bold text-left">Find Medicine</h1>
+                                <p class="text-left">Search and order medicines from nearby pharmacies</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg space-y-4">
+                            <div class="w-22 h-22">
+                                <img src="/assets/benner-image/4b.png" alt="" class="w-22 h-22">
+                            </div>
+                            <div>
+                                <h1 class="text-xl font-bold text-left">Find Medicine</h1>
+                                <p class="text-left">Search and order medicines from nearby pharmacies</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-gray-100 pt-0">
+                <div class="space-y-6 w-10/12 mx-auto p-12">
+                    <h1 class="text-2xl font-extrabold mt-0">Popular Services</h1>
+                    <div>
+                        <button
+                            class="px-4 py-2 hover:bg-blue-200 rounded-lg cursor-pointer items-center justify-center"><i
+                                class="fa-solid fa-user-doctor mr-2"></i>Doctors</button>
+                        <button class="px-4 py-2 hover:bg-blue-200 rounded-lg cursor-pointer"><i
+                                class="fa-solid fa-link mr-2"></i>Pharmacies</button>
+                        <button class="px-4 py-2 hover:bg-blue-200 rounded-lg cursor-pointer"><i
+                                class="fa-solid fa-hospital mr-2"></i>Hospitals</button>
+                        <button class="px-4 py-2 hover:bg-blue-200 rounded-lg cursor-pointer"><i
+                                class="fa-solid fa-truck-medical mr-2"></i>Emergency</button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </header>
+    <main>
+        <section class="w-10/12 mx-auto mt-18  space-y-10">
+            <div class="flex justify-between items-center">
+                <h1 class="text-xl font-bold">
+                    Top Doctors
+                </h1>
+                <p class="flex gap-4"><i class="fa-solid fa-arrow-left px-4 py-2 bg-gray-100 cursor-pointer"></i><i
+                        class="fa-solid fa-arrow-right px-4 py-2 bg-gray-100 cursor-pointer"></i></p>
+            </div>
+            <!-- doctors card -->
+
+            <!-- card 01 -->
+            <div class="grid lg:grid-cols-4 gap-4">
+                <div class="  rounded-lg ">
+                    <img src="/assets/doctors/r4.png" alt="">
+                    <div class="border-2 p-4 space-y-4 border-gray-200 rounded-b-lg">
+                        <div class="space-y-2">
+                            <h1 class="text-xl font-bold">Dr. Sarah Wilson</h1>
+                            <p>Cardiologist</p>
+                            <p><i class="fa-solid fa-star text-yellow-500"></i> 4.9 (127 reviews)</p>
+                            <p>15+ years experience</p>
+                        </div>
+                        <div class="space-x-4"><button class="bg-blue-500 px-4 py-4 rounded-lg"><i
+                                    class="fa-solid fa-calendar-days"></i>Book Visit</button>
+                            <i class="fa-solid fa-comment px-4 py-4 border-2 border-gray-200 rounded-lg "></i>
+                            <i class="fa-solid fa-phone px-4 py-4 border-2 border-gray-200 rounded-lg"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 2 -->
+                <div class="  rounded-lg ">
+                    <img src="/assets/doctors/r3.png" alt="">
+                    <div class="border-2 p-4 space-y-4  border-gray-200 rounded-b-lg">
+                        <div class="space-y-2">
+                            <h1 class="text-xl font-bold">Dr. Sarah Wilson</h1>
+                            <p>Cardiologist</p>
+                            <p><i class="fa-solid fa-star text-yellow-500"></i> 4.9 (127 reviews)</p>
+                            <p>15+ years experience</p>
+                        </div>
+                        <div class="space-x-4"><button class="bg-blue-500 px-4 py-4 rounded-lg"><i
+                                    class="fa-solid fa-calendar-days"></i>Book Visit</button>
+                            <i class="fa-solid fa-comment px-4 py-4 border-2 border-gray-200 rounded-lg "></i>
+                            <i class="fa-solid fa-phone px-4 py-4 border-2 border-gray-200 rounded-lg"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 3 -->
+                <div class="  rounded-lg ">
+                    <img src="/assets/doctors/r2.png" alt="">
+                    <div class="border-2 p-4 space-y-4  border-gray-200 rounded-b-lg">
+                        <div class="space-y-2">
+                            <h1 class="text-xl font-bold">Dr. Sarah Wilson</h1>
+                            <p>Cardiologist</p>
+                            <p><i class="fa-solid fa-star text-yellow-500"></i> 4.9 (127 reviews)</p>
+                            <p>15+ years experience</p>
+                        </div>
+                        <div class="space-x-4"><button class="bg-blue-500 px-4 py-4 rounded-lg"><i
+                                    class="fa-solid fa-calendar-days"></i>Book Visit</button>
+                            <i class="fa-solid fa-comment px-4 py-4 border-2 border-gray-200 rounded-lg "></i>
+                            <i class="fa-solid fa-phone px-4 py-4 border-2 border-gray-200 rounded-lg"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card 4 -->
+                <div class="  rounded-lg ">
+                    <img src="/assets/doctors/r1.png" alt="">
+                    <div class="border-2 p-4 space-y-4 border-gray-200 rounded-b-lg">
+                        <div class="space-y-2">
+                            <h1 class="text-xl font-bold">Dr. Sarah Wilson</h1>
+                            <p>Cardiologist</p>
+                            <p><i class="fa-solid fa-star text-yellow-500"></i> 4.9 (127 reviews)</p>
+                            <p>15+ years experience</p>
+                        </div>
+                        <div class="space-x-4"><button class="bg-blue-500 px-4 py-4 rounded-lg"><i
+                                    class="fa-solid fa-calendar-days"></i>Book Visit</button>
+                            <i class="fa-solid fa-comment px-4 py-4 border-2 border-gray-200 rounded-lg "></i>
+                            <i class="fa-solid fa-phone px-4 py-4 border-2 border-gray-200 rounded-lg"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- top pharmacy -->
+
+
+
+        <section class="w-10/12 mx-auto mt-18 space-y-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-xl font-bold">
+                    Top Pharmacy
+                </h1>
+                <p class="flex gap-4"><i class="fa-solid fa-arrow-left px-4 py-2 bg-gray-100 cursor-pointer"></i><i
+                        class="fa-solid fa-arrow-right px-4 py-2 bg-gray-100 cursor-pointer"></i></p>
+            </div>
+
+            <div class="grid lg:grid-cols-4  gap-4   ">
+                <!-- card 1 -->
+                <div class="flex space-x-4 p-2 border-2  border-gray-200 rounded-lg w-full">
+                    <img src="/assets/top permecy/p1.png" alt="" class="">
+                    <div class=" space-y-2">
+                        <div>
+                            <h1 class=" font-bold">LifeCare Pharmacy</h1>
+                            <p>24/7 Pharmacy</p>
+                            <p class="space-x-4"><i class="fa-solid fa-location-arrow"></i>0.8 miles away <span
+                                    class="font-extrabold">.</span><i class="fa-solid fa-clock"></i> Open</p>
+                        </div>
+                        <div class="flex gap-4 ">
+                            <button class="bg-blue-500 p-2  text-white rounded-lg ">Call Now</button>
+                            <p class=" border-2 px-4 py-2 border-gray-200 items-center justify-center rounded-lg"><i
+                                    class="fa-solid fa-comment"></i></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card-2 -->
+                <div class="flex space-x-4 p-2 border-2  border-gray-200 rounded-lg  w-full">
+                    <img src="/assets/top permecy/p2.png" alt="" class="">
+                    <div class=" space-y-2">
+                        <div>
+                            <h1 class=" font-bold">LifeCare Pharmacy</h1>
+                            <p>24/7 Pharmacy</p>
+                            <p class="space-x-4"><i class="fa-solid fa-location-arrow"></i>0.8 miles away <span
+                                    class="font-extrabold">.</span><i class="fa-solid fa-clock"></i> Open</p>
+                        </div>
+                        <div class="flex gap-4 ">
+                            <button class="bg-blue-500 p-2  text-white rounded-lg ">Call Now</button>
+                            <p class=" border-2 px-4 py-2 border-gray-200 items-center justify-center rounded-lg"><i
+                                    class="fa-solid fa-comment"></i></p>
+                        </div>
+                    </div>
+                </div>
+                <!-- card-3 -->
+                <div class="flex space-x-4 p-2 border-2  border-gray-200 rounded-lg  w-full">
+                    <img src="/assets/top permecy/p3.png" alt="" class="">
+                    <div class=" space-y-2">
+                        <div>
+                            <h1 class=" font-bold">LifeCare Pharmacy</h1>
+                            <p>24/7 Pharmacy</p>
+                            <p class="space-x-4"><i class="fa-solid fa-location-arrow"></i>0.8 miles away <span
+                                    class="font-extrabold">.</span><i class="fa-solid fa-clock"></i> Open</p>
+                        </div>
+                        <div class="flex gap-4 ">
+                            <button class="bg-blue-500 p-2  text-white rounded-lg ">Call Now</button>
+                            <p class=" border-2 px-4 py-2 border-gray-200 items-center justify-center rounded-lg"><i
+                                    class="fa-solid fa-comment"></i></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card-4 -->
+                <div class="flex space-x-4 p-2 border-2  border-gray-200 rounded-lg  w-full">
+                    <img src="/assets/top permecy/p4.png" alt="" class="">
+                    <div class=" space-y-2">
+                        <div>
+                            <h1 class=" font-bold">LifeCare Pharmacy</h1>
+                            <p>24/7 Pharmacy</p>
+                            <p class="space-x-4"><i class="fa-solid fa-location-arrow"></i>0.8 miles away <span
+                                    class="font-extrabold">.</span><i class="fa-solid fa-clock"></i> Open</p>
+                        </div>
+                        <div class="flex gap-4 ">
+                            <button class="bg-blue-500 p-2  text-white rounded-lg ">Call Now</button>
+                            <p class=" border-2 px-4 py-2 border-gray-200 items-center justify-center rounded-lg"><i
+                                    class="fa-solid fa-comment"></i></p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Leading Hospitals -->
+
+        <section class="justify-center items-center mx-auto w-10/12 mt-18       ">
+            <div class="flex justify-between items-center">
+                <h1 class="text-xl font-bold">
+                    Leading Hospitals
+                </h1>
+                <p class="flex gap-4"><i class="fa-solid fa-arrow-left px-4 py-2 bg-gray-100 cursor-pointer"></i><i
+                        class="fa-solid fa-arrow-right px-4 py-2 bg-gray-100 cursor-pointer"></i></p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-4  p-6 ">
+
+                <!-- Card 1 -->
+                <div class="w-full flex flex-col">
+                    <img src="/assets/Leading Hospitals/l1.png" alt="" class="w-full ">
+                    <div class="border-2 border-gray-200 rounded-b-lg p-4 flex flex-col flex-grow">
+
+                        <!-- Hospital Info -->
+                        <div class="space-y-2">
+                            <h1 class="font-bold">Metropolitan General Hospital</h1>
+                            <p>Multi-Specialty</p>
+                            <p><i class="fa-solid fa-location-dot mr-2"></i>Downtown Medical District</p>
+                            <p><i class="fa-solid fa-bed mr-2"></i>450 beds</p>
+                        </div>
+
+                        <hr class="border-gray-300 my-4">
+
+                        <!-- Key Specialties -->
+                        <div class="flex-grow">
+                            <h1 class="text-xl font-bold mb-2">Key Specialties</h1>
+                            <div class="flex flex-wrap gap-2">
+                                <button class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Emergency
+                                    Care</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Surgery</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Cardiology</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Neurology</button>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Buttons -->
+                        <div class="grid lg:flex items-center gap-2 mt-4">
+                            <button class="px-6 py-3 rounded-lg bg-blue-500 text-white font-bold flex-shrink-0">Book
+                                Appointment</button>
+                            <p class="px-4 py-2 border-2 border-gray-200 rounded-lg"><i class="fa-solid fa-comment"></i>
+                            </p>
+                            <p class="px-4 py-2 border-2 border-gray-200 rounded-lg"><i class="fa-solid fa-phone"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="w-full flex flex-col">
+                    <img src="/assets/Leading Hospitals/l3.png" alt="" class="w-full rounded-t-lg">
+                    <div class="border-2 border-gray-200 rounded-b-lg p-4 flex flex-col flex-grow">
+
+                        <div class="space-y-2">
+                            <h1 class="font-bold">Metropolitan General Hospital</h1>
+                            <p>Multi-Specialty</p>
+                            <p><i class="fa-solid fa-location-dot mr-2"></i>Downtown Medical District</p>
+                            <p><i class="fa-solid fa-bed mr-2"></i>450 beds</p>
+                        </div>
+
+                        <hr class="border-gray-300 my-4">
+
+                        <div class="flex-grow">
+                            <h1 class="text-xl font-bold mb-2">Key Specialties</h1>
+                            <div class="flex flex-wrap gap-2">
+                                <button class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Emergency
+                                    Care</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Surgery</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Cardiology</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Neurology</button>
+                            </div>
+                        </div>
+
+                        <div class="grid lg:flex items-center gap-2 mt-4">
+                            <button class="px-6 py-3 rounded-lg bg-blue-500 text-white font-bold flex-shrink-0">Book
+                                Appointment</button>
+                            <p class="px-4 py-2 border-2 border-gray-200 rounded-lg"><i class="fa-solid fa-comment"></i>
+                            </p>
+                            <p class="px-4 py-2 border-2 border-gray-200 rounded-lg"><i class="fa-solid fa-phone"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="w-full flex flex-col">
+                    <img src="/assets/Leading Hospitals/l2.png" alt="" class="w-full rounded-t-lg">
+                    <div class="border-2 border-gray-200 rounded-b-lg p-4 flex flex-col flex-grow">
+
+                        <div class="space-y-2">
+                            <h1 class="font-bold">Metropolitan General Hospital</h1>
+                            <p>Multi-Specialty</p>
+                            <p><i class="fa-solid fa-location-dot mr-2"></i>Downtown Medical District</p>
+                            <p><i class="fa-solid fa-bed mr-2"></i>450 beds</p>
+                        </div>
+
+                        <hr class="border-gray-300 my-4">
+
+                        <div class="flex-grow">
+                            <h1 class="text-xl font-bold mb-2">Key Specialties</h1>
+                            <div class="flex flex-wrap gap-2">
+                                <button class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Emergency
+                                    Care</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Surgery</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Cardiology</button>
+                                <button
+                                    class="px-4 py-2 rounded-full bg-blue-300 text-blue-700 font-bold">Neurology</button>
+                            </div>
+                        </div>
+
+                        <div class="grid lg:flex items-center gap-2 mt-4">
+                            <button class="px-6 py-3 rounded-lg bg-blue-500 text-white font-bold flex-shrink-0">Book
+                                Appointment</button>
+                            <p class="px-4 py-2 border-2 border-gray-200 rounded-lg"><i class="fa-solid fa-comment"></i>
+                            </p>
+                            <p class="px-4 py-2 border-2 border-gray-200 rounded-lg"><i class="fa-solid fa-phone"></i>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- emergency -->
+
+        <section class="bg-[#FEE2E2] mt-18 ">
+            <div class="w-10/12 mx-auto  p-6">
+                <div class="text-left">
+                    <h1 class="text-xl font-bold text-red-500"><i
+                            class="fa-solid fa-exclamation px-3 py-2 rounded-full border-2 border-red-500 mr-2"></i>Emergency
+                        Services</h1>
+                </div>
+                <div class="grid lg:grid-cols-4 gap-4 mt-10 ">
+                    <!-- card -->
+                    <div class="bg-white rounded-lg p-4 space-y-4">
+                        <h1 class="bg-red-300 rounded-full text-white h-8
+                        w-8 items-center justify-center flex"><i class="fa-solid fa-phone"></i></h1>
+                        <div class="text-left space-y-2">
+                            <p class="font-bold">Emergency Helpline</p>
+                            <p>24/7 emergency support and ambulance service</p>
+                        </div>
+                        <div>
+                            <button class="py-4 text-white rounded-lg items-center  w-full bg-red-700"><i
+                                    class="fa-solid fa-phone mr-2"></i>Call 999</button>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+
+                    <div class="bg-white rounded-lg p-4 space-y-4">
+                        <h1
+                            class="bg-red-300 rounded-full h-8 w-8 flex items-center justify-center text-white px-3 py-4">
+                            <i class="fa-solid fa-truck-medical"></i>
+                        </h1>
+                        <div class="text-left space-y-2">
+                            <p class="font-bold">Ambulance Service</p>
+                            <p>24/7 emergency support and ambulance service</p>
+                        </div>
+                        <div>
+                            <button class="py-4 text-white rounded-lg items-center w-full bg-red-700"><i
+                                    class="fa-solid fa-phone mr-2"></i>Call 999</button>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+
+                    <div class="bg-white rounded-lg p-4 space-y-4">
+                        <h1
+                            class="bg-red-300 rounded-full text-white flex items-center justify-center h-8 w-8 px-3 py-4">
+                            <i class="fa-solid fa-hospital"></i>
+                        </h1>
+                        <div class="text-left space-y-2">
+                            <p class="font-bold">First Aid Guide</p>
+                            <p>24/7 emergency support and ambulance service</p>
+                        </div>
+                        <div>
+                            <button class="py-4 text-white rounded-lg items-center w-full bg-red-700"><i
+                                    class="fa-solid fa-phone mr-2"></i>Call 999</button>
+                        </div>
+                    </div>
+                    <!-- 4 -->
+
+                    <div class="bg-white rounded-lg p-4 space-y-4">
+                        <h1
+                            class="bg-red-300 rounded-full text-white h-8 w-8 flex justify-center items-center px-3 py-4">
+                            <i class="fa-solid fa-hospital-user"></i>
+                        </h1>
+                        <div class="text-left space-y-2">
+                            <p class="font-bold">Medical Emergency Service</p>
+                            <p>24/7 emergency support and ambulance service</p>
+                        </div>
+                        <div>
+                            <button class="py-4 text-white rounded-lg items-center w-full bg-red-700"><i
+                                    class="fa-solid fa-phone mr-2"></i>Call 999</button>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="bg-white rounded-lg mt-6">
+                    <div class="p-6">
+                        <div class="text-left text-xl font-bold ">Nearby Emergency Facilities </div>
+                        <div class="grid lg:grid-cols-4 gap-2 mt-10">
+                            <div class="border-2 border-gray-200 rounded-lg p-2 space-y-2">
+                                <h1 class="font-bold">City Emergency Hospital</h1>
+                                <div class="flex justify-between">
+                                    <h1 class="text-sm">Distance: 0.8 miles</h1>
+                                    <h1 class="text-sm">wait time: 5-10 mins</h1>
+                                </div>
+                                <div class="flex justify-between">
+                                    <h1 class="text-green-500">Available</h1>
+                                    <button class="text-white p-2 rounded-lg bg-red-500">Get Directions</button>
+                                </div>
+                            </div>
+
+
+                            <!-- 2 -->
+
+
+                            <div class="border-2 border-gray-200 rounded-lg p-2 space-y-2">
+                                <h1 class="font-bold">City Emergency Hospital</h1>
+                                <div class="flex justify-between">
+                                    <h1 class="text-sm">Distance: 0.8 miles</h1>
+                                    <h1 class="text-sm">wait time: 5-10 mins</h1>
+                                </div>
+                                <div class="flex justify-between">
+                                    <h1 class="text-green-500">Available</h1>
+                                    <button class="text-white p-2 rounded-lg bg-red-500">Get Directions</button>
+                                </div>
+                            </div>
+
+                            <!-- 3 -->
+
+                            <div class="border-2 border-gray-200 rounded-lg p-2 space-y-2">
+                                <h1 class="font-bold">City Emergency Hospital</h1>
+                                <div class="flex justify-between">
+                                    <h1 class="text-sm">Distance: 0.8 miles</h1>
+                                    <h1 class="text-sm">wait time: 5-10 mins</h1>
+                                </div>
+                                <div class="flex justify-between">
+                                    <h1 class="text-green-500">Available</h1>
+                                    <button class="text-white p-2 rounded-lg bg-red-500">Get Directions</button>
+                                </div>
+                            </div>
+
+                            <!-- 4 -->
+
+                            <div class="border-2 border-gray-200 rounded-lg p-2 space-y-2">
+                                <h1 class="font-bold">City Emergency Hospital</h1>
+                                <div class="flex justify-between">
+                                    <h1 class="text-sm">Distance: 0.8 miles</h1>
+                                    <h1 class="text-sm">wait time: 5-10 mins</h1>
+                                </div>
+                                <div class="flex justify-between ">
+                                    <h1 class="text-green-500">Available</h1>
+                                    <button class="text-white p-2 rounded-lg bg-red-500">Get Directions</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--  -->
+
+        <section class="">
+            <div class="w-10/12 mx-auto mt-18 mb-18">
+                <div class="flex flex-col mb-18 items-center justify-center">
+                    <h1 class="text-xl font-bold">How It's Work</h1>
+                    <p>Simple steps to access healthcare services</p>
+                </div>
+                <div class=" grid lg:grid-cols-5 flex gap-4 ">
+                    <div class="rounded-lg border-2 border-gray-200 p-6 space-y-2 ">
+                        <div class=" flex flex-col justify-center items-center  space-y-2">
+                            <h1><i class="fa-solid fa-magnifying-glass p-2 rounded-full bg-blue-200"></i></h1>
+                            <p class="font-bold">Search</p>
+                        </div>
+                        <p class="items-center">Find medical services or medicines near you </p>
+                    </div>
+                    <div class="rounded-lg border-2 border-gray-200 space-y-2 p-6">
+                        <div class="flex flex-col items-center justify-center">
+                            <h1><i class="fa-solid fa-location-dot p-2 rounded-full bg-blue-200 "></i></h1>
+                            <h1 class="font-bold">Location</h1>
+                        </div>
+                        <p class="text-full">Find medical services or medicines near you </p>
+                    </div>
+                    <div class="rounded-lg border-2 border-gray-200 space-y-2 p-6">
+                        <div class="flex flex-col items-center">
+                            <h1><i class="fa-solid fa-book p-2 rounded-full bg-blue-200"></i></h1>
+                            <h1 class="font-bold">Booked</h1>
+                        </div>
+                        <p>Find medical services or medicines near you </p>
+                    </div>
+                    <div class="rounded-lg border-2 border-gray-200 space-y-2 p-6">
+                        <div class="flex flex-col items-center">
+                            <h1><i class="fa-solid fa-truck-medical p-2 rounded-full bg-blue-200"></i></h1>
+                            <h1 class="font-bold">Emergency</h1>
+                        </div>
+                        <p>Find medical services or medicines near you </p>
+                    </div>
+                    <div class="rounded-lg border-2 border-gray-200 space-y-2 p-6">
+                        <div class="flex flex-col items-center">
+                            <h1><i class="fa-solid fa-truck p-2 rounded-full bg-blue-200"></i></h1>
+                            <h1 class="font-bold">Delivery</h1>
+                        </div>
+                        <p>Find medical services or medicines near you </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- user say -->
+
+        <section class="bg-[#F3F4F6]">
+            <div class="w-10/12 mx-auto p-12">
+                <div class="flex flex-col justify-center items-center p-6">
+                    <h1 class="text-xl font-bold">What Our Users Say</h1>
+                    <p>Trusted by thousands of users</p>
+                </div>
+                <div class="grid lg:grid-cols-3 gap-4">
+                    <div class="bg-white rounded-lg p-2 space-y-2">
+                        <div class="flex gap-2 ">
+                            <div>
+                                <img src="/assets/cp.png" alt="">
+                            </div>
+                            <div>
+                                <h1 class="font-bold">Sarah Johnson</h1>
+                                <p class="flex text-yellow-500"><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+                            </div>
+                        </div>
+                        <h1 class="text-sm">Medical made it so easy to find medicines during emergency situations,
+                            Highly recommended!</h1>
+                    </div>
+
+                    <!-- 2 -->
+
+                    <div class="bg-white rounded-lg p-2 space-y-2">
+                        <div class="flex gap-2 ">
+                            <div>
+                                <img src="/assets/cp.png" alt="">
+                            </div>
+                            <div>
+                                <h1 class="font-bold">Sarah Johnson</h1>
+                                <p class="flex text-yellow-500"><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+                            </div>
+                        </div>
+                        <h1 class="text-sm">Medical made it so easy to find medicines during emergency situations,
+                            Highly recommended!</h1>
+                    </div>
+
+
+                    <!-- 3 -->
+
+
+                    <div class="bg-white rounded-lg p-2 space-y-2">
+                        <div class="flex gap-2 ">
+                            <div>
+                                <img src="/assets/cp.png" alt="">
+                            </div>
+                            <div>
+                                <h1 class="font-bold">Sarah Johnson</h1>
+                                <p class="flex text-yellow-500"><i class="fa-solid fa-star"></i><i
+                                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+                            </div>
+                        </div>
+                        <h1 class="text-sm">Medical made it so easy to find medicines during emergency situations,
+                            Highly recommended!</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-gray-800 text-gray-300 py-10 ">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+            <!-- Medical -->
+            <div>
+                <h2 class="font-bold text-white mb-3">Medical</h2>
+                <p class="mb-4">Finding healthcare services made simple</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="hover:text-white"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h2 class="font-bold text-white mb-3">Services</h2>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">Find Medicines</a></li>
+                    <li><a href="#" class="hover:text-white">Booked Appointments</a></li>
+                    <li><a href="#" class="hover:text-white">Emergency Services</a></li>
+                    <li><a href="#" class="hover:text-white">Health Tips</a></li>
+                </ul>
+            </div>
+
+            <!-- Company -->
+            <div>
+                <h2 class="font-bold text-white mb-3">Company</h2>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white">About Us</a></li>
+                    <li><a href="#" class="hover:text-white">Careers</a></li>
+                    <li><a href="#" class="hover:text-white">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Download App -->
+            <div>
+                <h2 class="font-bold text-white mb-3">Download App</h2>
+                <div class="space-y-3">
+                    <a href="#"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            alt="Google Play" class="h-12"></a>
+                    <a href="#"><img
+                            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="App Store" class="h-12"></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom text -->
+        <div class="mt-10 border-t border-gray-600 pt-6 text-center text-sm text-gray-400">
+            © 2025 Joyordhan Serker. All rights reserved
+        </div>
+    </footer>
+
+</body>
+
+</html>
